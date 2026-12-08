@@ -4,7 +4,7 @@
     <img src="powerbi/Company Analysis.png" alt="Company Analysis" width="1923" height="1093">
     <img src="powerbi/Standard DCF Analysis.png" alt="Standard DCF" width="1923" height="1093">
     <img src="powerbi/Reverse DCF Analysis.png" alt="Reverse DCF" width="1923" height="1093">
-    <img src="powerbi/Portfolio Screener.png" alt="Portfolio Screener" iwidth="1923" height="1093">
+    <img src="powerbi/Portfolio Screener.png" alt="Portfolio Screener" width="1923" height="1093">
 </div>
 
 ## 📌 Introduction/Project Overview  
@@ -117,7 +117,7 @@ My final dashboard file is in [dashboard.pbix](powerbi/StockAutomation.pbix)
 ### Reverse DCF Chart:  
 -Reverse DCF reveals the market's growth expectations, several companies require exceptionally high future growth to justify today's valuation. (E.g. Apple, Amazon, AMD, Microsoft)  
 
-### Scenario Analaysis Chart:  
+### Scenario Analysis Chart:  
 -Scenario Analysis highlights valuation sensitivity, changing only a few assumptions produces large valuation differences.  
 -This demonstrates why DCF outputs should always be interpreted together with scenario analysis rather than as a single absolute value.
 
